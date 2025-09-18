@@ -1,0 +1,8 @@
+#這是註解
+#這是不須進行版控的清單
+
+.settings/
+bin/
+.classpath
+.project
+.DS_Store
